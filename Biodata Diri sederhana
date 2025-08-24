@@ -1,0 +1,24 @@
+<?php
+
+function cetakBiodata(){
+	$biodata = array(
+		'nama' => 'Naufal Zanuwar Sudarto',
+        'Panggilan' => 'Naufal atau Bang ZS',
+		'alamat' => 'Jl. dr Setiabudi 121 Pandean Karanganom Klaten Utara',
+   
+		'hobbies' => ['Coding', 'Traveling', 'Gaming, editing video'],
+		'rabi_menikah' => false,
+		'school' => array('highSchool' => 'SMK MUHAMMADIYAH 2 KLATEN UTARA', 'university' => 'STMIK AMIKOM SURAKARTA'),
+    
+		'skills' => [
+			array('id' => 1, 'skill' => 'Java'),
+			array('id' => 2, 'skill' => 'PHP'),
+			array('id' => 1, 'skill' => 'Javascript'),
+			array('id' => 3, 'skill' => 'Multimedia')
+		]
+	);
+	return json_encode([$biodata]);
+}
+
+
+echo cetakBiodata();
